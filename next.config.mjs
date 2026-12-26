@@ -22,6 +22,17 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  // Photos and icons may be reused by browsers for a day instead of being checked again on
+  // every page view (each check is a Vercel request). A photo replaced under the same file
+  // name shows up within a day; give it a new name to show it at once.
+  async headers() {
+    return [
+      {
+        source: "/:all*(jpg|jpeg|png|webp|svg|ico|mp4|webm)",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      },
+    ]
+  },
   experimental: {
     webpackBuildWorker: true,
     parallelServerBuildTraces: true,

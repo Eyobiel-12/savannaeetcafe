@@ -1,6 +1,6 @@
 "use client"
 
-import Link from "next/link"
+import Link from "@/components/link"
 import { Button } from "@/components/ui/button"
 import { Calendar, Clock, MapPin, Phone, ChevronDown } from "lucide-react"
 import FeaturedDishes from "@/components/featured-dishes"

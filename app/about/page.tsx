@@ -4,7 +4,7 @@ import Image from "next/image"
 import { Award, Clock, Users, Utensils } from "lucide-react"
 import { useTranslation } from "@/lib/i18n"
 import { Button } from "@/components/ui/button"
-import Link from "next/link"
+import Link from "@/components/link"
 
 export default function AboutPage() {
   const { t } = useTranslation()
